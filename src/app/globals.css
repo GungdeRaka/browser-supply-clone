@@ -1,26 +1,20 @@
+/* 1. Import font Gambetta dari Fontshare */
+@import url('https://api.fontshare.com/v2/css?f[]=gambetta@500,400&display=swap');
+
+/* 2. Import Tailwind CSS (Cara v4) */
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* 3. Konfigurasi Tema (Pengganti tailwind.config.js) */
+@theme {
+  /* Menghubungkan variabel Next.js ke class font-sans */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  
+  /* Mendaftarkan Gambetta ke class font-serif */
+  --font-serif: "Gambetta", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* 4. Base styles */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #09090b;
+  color: #ffffff;
 }
