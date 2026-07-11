@@ -1,6 +1,6 @@
 import { Inter } from 'next/font/google';
 import './globals.css';
-import Navbar from '@/components/layouts/Navbar';
+
 
 // Konfigurasi font Inter dari next/font/google
 const inter = Inter({ 
@@ -20,7 +20,6 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${inter.variable}`}>
       {/* Set antialiased agar font terlihat lebih halus (khas macOS/iOS) */}
       <body className="font-sans antialiased">
-        <Navbar/>
         {children}
       </body>
     </html>
