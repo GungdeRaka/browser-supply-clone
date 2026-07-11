@@ -30,7 +30,7 @@ export default function Hero() {
             </p>
 
             {/* 4. CTA Button (dengan efek slot machine) */}
-            <button className="group mt-10 inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-base font-medium text-black transition-all hover:bg-zinc-200 active:scale-95">
+            <button className="group mt-10 inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-base font-medium text-black transition-all hover:bg-zinc-200 active:scale-95 cursor-pointer">
                 <div className="relative flex h-6 items-start overflow-hidden">
                     <div className="flex flex-col transition-transform duration-500 ease-[cubic-bezier(0.19,1,0.22,1)] group-hover:-translate-y-1/2">
                         <span className="flex h-6 items-center">Browse templates</span>

@@ -20,10 +20,10 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full">
       
       <div 
-        className="absolute inset-0 pointer-events-none bg-[#09090b]/10 backdrop-blur-2xl"
+        className="absolute inset-0 h-28 pointer-events-none bg-linear-to-b bg-gray-500/5 to-transparent via-transparent backdrop-blur-md"
         style={{
-          WebkitMaskImage: 'linear-gradient(to bottom, black 50%, transparent 100%)',
-          maskImage: 'linear-gradient(to bottom, black 50%, transparent 100%)',
+          WebkitMaskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
+          maskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
         }}
       />
 
