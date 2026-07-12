@@ -24,8 +24,8 @@ export default function VideoShowcase() {
 
         <section
             ref={containerRef}
-            className="relative z-10 border-x border-mauve-800/90 w-4/6 pb-20 pt-10 flex flex-col items-center justify-center mx-auto"
-            style={{ perspective: '1200px' }}
+            className="relative z-10 border-x border-mauve-800/90 w-4/6 pt-10 flex flex-col items-center justify-center mx-auto"
+            // style={{ perspective: '1200px' }}
         >
 
             <motion.div
@@ -59,22 +59,7 @@ export default function VideoShowcase() {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
                 </div>
             </motion.div>
-            <hr className='w-screen border border-mauve-800/90 mt-6' />
-            <div className='grid grid-cols-3 w-full'>
-                <div className='flex flex-col items-center justify-center w-full h-40'>
-                    <p className='text-4xl text-white font-serif'>6+</p>
-                    <span className='text-base text-mauve-400/90 font-sans mt-3'>Years building sites</span>
-                </div>
-                <div className='flex flex-col items-center justify-center w-full  border-x border-mauve-800/90 h-40'>
-                    <p className='text-4xl text-white font-serif'>2,000+</p>
-                    <span className='text-base text-mauve-400/90 font-sans mt-3'>Templates sold</span>
-                </div>
-                <div className='flex flex-col items-center justify-center w-full h-40'>
-                    <p className='text-4xl text-white font-serif'>5/5</p>
-                    <span className='text-base text-mauve-400/90 font-sans mt-3'>Template rating</span>
-                </div>
-            </div>
-            <hr className='w-screen border border-mauve-800/90'/>
+
         </section>
     );
 }
