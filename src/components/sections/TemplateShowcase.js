@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import Image from 'next/image';
 import { motion } from 'framer-motion';
 
 export default function TemplateShowcase() {
@@ -9,6 +10,7 @@ export default function TemplateShowcase() {
     { 
       id: 1, 
       title: 'Selene', 
+      img: '/images/selene-template.avif',
       category: 'AI SAAS', 
       price: '$129 USD', 
       isNew: true 
@@ -16,6 +18,7 @@ export default function TemplateShowcase() {
     { 
       id: 2, 
       title: 'Zenna', 
+      img: '/images/zenna-template.avif',
       category: 'YOGA STUDIO', 
       price: '$129 USD', 
       isNew: false 
@@ -23,7 +26,8 @@ export default function TemplateShowcase() {
     { 
       id: 3, 
       title: 'Traction', 
-      category: 'SMMA', 
+      category: 'SMMA',
+      img: '/images/traction-template.avif', 
       price: '$129 USD', 
       isNew: false 
     },
@@ -33,19 +37,16 @@ export default function TemplateShowcase() {
     // Tambahkan 'relative' pada section induk agar bubble oranye tidak keluar jalur
     <section className="relative pt-24 flex flex-col border-x border-mauve-800/90 w-4/6 mx-auto">
       
-      {/* 
-        Bubble Oranye Background 
-        Posisinya di kiri (-left-[15%]), di belakang elemen lain (pointer-events-none)
-      */}
-      <div className="absolute left-[-15%] top-[10%] h-[500px] w-[500px] rounded-full bg-[#521a11] blur-[150px] overflow-hidden opacity-60 pointer-events-none" />
+      
+      <div className="absolute left-[-35%] top-[50%] h-[800px] w-[300px] rounded-full bg-linear-30 from-amber-200 to-rose-900 blur-[50px] rotate-18 overflow-hidden opacity-60 pointer-events-none" />
 
       {/* Bagian Header dengan Animasi Scroll Reveal */}
       <motion.div 
         initial={{ opacity: 0, y: 40 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
-        transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-        className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-8 px-6 pb-20"
+        transition={{ duration: 0.9, ease: [0.6, 1, 0.3, 1] }}
+        className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-8 px-6 pb-10"
       >
         <div className="max-w-2xl">
           <h2 className="text-5xl md:text-6xl lg:text-[64px] font-serif leading-tight tracking-tight text-white">
@@ -74,15 +75,20 @@ export default function TemplateShowcase() {
       {/* Grid Area */}
       <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 border-t border-white/5 divide-y md:divide-y-0 md:divide-x divide-white/5">
         {templates.map((tpl) => (
-          // Box Induk dengan flex-col dan gap-8 untuk memberi jarak antara gambar dan teks
           <div 
             key={tpl.id} 
-            className="group/box p-8 transition-colors duration-500 hover:bg-white/[0.02] min-h-[420px] flex flex-col justify-center gap-8"
+            className="group/box px-8 py-10 transition-colors duration-500 hover:bg-white/2  flex flex-col justify-center gap-8"
           >
             {/* Kontainer Gambar (Terangkat saat hover) */}
             <div className="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-zinc-800/50 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl hover:shadow-black/50 cursor-pointer">
               <div className="absolute inset-0 flex items-center justify-center text-zinc-600 font-sans text-sm">
-                Image Placeholder
+                <Image 
+                  src={tpl.img} 
+                  alt={tpl.title} 
+                  width={500} 
+                  height={500} 
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
 
@@ -101,7 +107,7 @@ export default function TemplateShowcase() {
               </div>
               
               {/* Baris Kategori & Harga */}
-              <div className="text-sm font-medium text-zinc-400 tracking-wide uppercase flex items-center">
+              <div className="text-xs font-medium text-zinc-400 tracking-wide uppercase flex items-center">
                 {tpl.category} 
                 <span className="mx-2.5 text-zinc-600">•</span> 
                 {tpl.price}

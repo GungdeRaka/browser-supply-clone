@@ -1,5 +1,6 @@
 import { Inter } from 'next/font/google';
 import './globals.css';
+import SmoothScroll from '@/components/layout/SmoothScroll';
 
 
 // Konfigurasi font Inter dari next/font/google
@@ -20,7 +21,9 @@ export default function RootLayout({ children }) {
     <html lang="en" className={`${inter.variable}`}>
       {/* Set antialiased agar font terlihat lebih halus (khas macOS/iOS) */}
       <body className="font-sans antialiased">
-        {children}
+        <SmoothScroll>
+          {children}
+        </SmoothScroll>
       </body>
     </html>
   );

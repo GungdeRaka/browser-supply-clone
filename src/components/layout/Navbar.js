@@ -8,8 +8,8 @@ const NavItem = ({ label, href }) => {
   return (
     <a href={href} className="group relative flex h-5 items-start overflow-hidden">
       <div className="flex flex-col transition-transform duration-500 ease-[cubic-bezier(0.19,1,0.22,1)] group-hover:-translate-y-1/2">
-        <span className="flex h-5 items-center text-lg font-medium text-white">{label}</span>
-        <span className="flex h-5 items-center text-lg font-medium text-white">{label}</span>
+        <span className="flex h-5 items-center text-md font-medium text-white">{label}</span>
+        <span className="flex h-5 items-center text-md font-medium text-white">{label}</span>
       </div>
     </a>
   );
@@ -20,7 +20,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full">
       
       <div 
-        className="absolute inset-0 h-28 pointer-events-none bg-linear-to-b bg-gray-500/5 to-transparent via-transparent backdrop-blur-md"
+        className="absolute inset-0 h-26 pointer-events-none bg-linear-to-b  to-transparent via-transparent backdrop-blur-md"
         style={{
           WebkitMaskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
           maskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
@@ -48,7 +48,7 @@ export default function Navbar() {
         </div>
 
         {/* Navigation Links */}
-        <nav className="hidden md:flex items-center space-x-8">
+        <nav className="hidden md:flex items-center space-x-2 gap-0.5">
           <NavItem label="Templates" href="#templates" />
           <NavItem label="Live examples" href="#live-examples" />
           <NavItem label="Support" href="#support" />

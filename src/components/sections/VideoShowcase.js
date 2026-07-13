@@ -11,10 +11,10 @@ export default function VideoShowcase() {
         target: containerRef,
 
 
-        offset: ["start end", "center center"]
+        offset: ["start end", "end end"]
     });
 
-    const rotateX = useTransform(scrollYProgress, [0, 0.9], [40, 0]);
+    const rotateX = useTransform(scrollYProgress, [0, 1], [25, 0]);
 
     // const scale = useTransform(scrollYProgress, [0, 1], [0.8, 1]);
 
@@ -24,8 +24,8 @@ export default function VideoShowcase() {
 
         <section
             ref={containerRef}
-            className="relative z-10 border-x border-mauve-800/90 w-4/6 pt-10 flex flex-col items-center justify-center mx-auto"
-            // style={{ perspective: '1200px' }}
+            className="relative z-10 border-x border-mauve-800/90 w-4/6 pb-20 pt-10 flex flex-col items-center justify-center mx-auto"
+            style={{ perspective: '1200px' }}
         >
 
             <motion.div
