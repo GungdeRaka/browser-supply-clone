@@ -17,9 +17,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    // Masukkan variable font ke tag html
     <html lang="en" className={`${inter.variable}`}>
-      {/* Set antialiased agar font terlihat lebih halus (khas macOS/iOS) */}
+      
       <body className="font-sans antialiased">
         <SmoothScroll>
           {children}
