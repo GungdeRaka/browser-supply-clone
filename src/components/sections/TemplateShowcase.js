@@ -34,8 +34,7 @@ export default function TemplateShowcase() {
   ];
 
   return (
-    // Tambahkan 'relative' pada section induk agar bubble oranye tidak keluar jalur
-    <section className="relative pt-24 flex flex-col border-x border-mauve-800/90 w-4/6 mx-auto">
+    <section className="relative pt-8 flex flex-col w-full">
       
       
       <div className="absolute left-[-35%] top-[50%] h-[800px] w-[300px] rounded-full bg-linear-30 from-amber-200 to-rose-900 blur-[50px] rotate-18 overflow-hidden opacity-60 pointer-events-none" />
@@ -46,14 +45,14 @@ export default function TemplateShowcase() {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.9, ease: [0.6, 1, 0.3, 1] }}
-        className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-8 px-6 pb-10"
+        className="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-8 px-6 pb-10"
       >
-        <div className="max-w-2xl">
-          <h2 className="text-5xl md:text-6xl lg:text-[64px] font-serif leading-tight tracking-tight text-white">
+        <div className="max-w-2xl lg:w-[70%]">
+          <h2 className="text-4xl lg:text-5xl  font-serif leading-tight tracking-tight text-white">
             Premium templates <br />
             <span className="italic">built</span> to drive <span className="italic">results</span>
           </h2>
-          <p className="mt-6 text-lg text-zinc-400 font-sans leading-relaxed max-w-xl">
+          <p className="mt-4 text-sm lg:text-base text-zinc-400 font-sans leading-relaxed max-w-[85%] lg:max-w-[85%] md:max-w-full">
             Pick a template, swap in your content, and go live. Your business website can be up and running this afternoon.
           </p>
         </div>
@@ -73,14 +72,14 @@ export default function TemplateShowcase() {
       </motion.div>
 
       {/* Grid Area */}
-      <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 border-t border-white/5 divide-y md:divide-y-0 md:divide-x divide-white/5">
+      <div className="relative z-10 grid grid-cols-1 lg:grid-cols-3 border-t border-white/5 divide-y md:divide-y-0 md:divide-x divide-white/5">
         {templates.map((tpl) => (
           <div 
             key={tpl.id} 
-            className="group/box px-8 py-10 transition-colors duration-500 hover:bg-white/2  flex flex-col justify-center gap-8"
+            className="group/box p-8  transition-colors duration-500 hover:bg-white/2  flex flex-col justify-center gap-8"
           >
             {/* Kontainer Gambar (Terangkat saat hover) */}
-            <div className="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-zinc-800/50 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl hover:shadow-black/50 cursor-pointer">
+            <div className="relative w-full aspect-video rounded-lg overflow-hidden bg-zinc-800/50 transition-all duration-500 hover:-translate-y-3 hover:shadow-2xl hover:shadow-black/50 cursor-pointer">
               <div className="absolute inset-0 flex items-center justify-center text-zinc-600 font-sans text-sm">
                 <Image 
                   src={tpl.img} 

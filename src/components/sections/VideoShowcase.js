@@ -24,7 +24,7 @@ export default function VideoShowcase() {
 
         <section
             ref={containerRef}
-            className="relative z-10 pt-5 flex flex-col items-center justify-center mx-auto"
+            className="relative z-10 pt-5 flex flex-col items-center justify-center "
             style={{ perspective: '1200px' }}
         >
 
@@ -50,24 +50,24 @@ export default function VideoShowcase() {
                         Browser Anda tidak mendukung tag video.
                     </video>
 
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute inset-0 bg-linear-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
                 </div>
             </motion.div>
-            <div className='grid grid-cols-2 lg:grid-cols-3 w-full border-t border-mauve-800/90 mt-4 '>
-                <div className='flex flex-col border-r border-mauve-800/90 items-center justify-center w-full h-40'>
+            <div className='grid grid-cols-2 lg:grid-cols-3 w-full border-t border-[#212121]/90 mt-4 '>
+                <div className='flex flex-col border-r border-[#212121]/90 items-center justify-center w-full h-40'>
                     <p className='text-4xl text-white font-serif'>6+</p>
                     <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Years building sites</span>
                 </div>
-                {/* <div className=' h-40 md:hidden'/> */}
+                
                 <div className='flex lg:hidden flex-col items-center justify-center w-full h-40'>
                     <p className='text-4xl text-white font-serif'>5/5</p>
                     <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Template rating</span>
                 </div>
-                <div className='flex flex-col col-span-2 lg:col-span-1 items-center lg:border-0 border-t border-mauve-800/90 justify-center w-full h-40'>
+                <div className='flex flex-col col-span-2 lg:col-span-1 items-center lg:border-0 border-t border-[#212121]/90 justify-center w-full h-40'>
                     <p className='text-4xl text-white font-serif'>2,000+</p>
                     <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Templates sold</span>
                 </div>
-                <div className='lg:flex hidden flex-col border-l border-mauve-800/90 items-center justify-center  w-full h-40'>
+                <div className='lg:flex hidden flex-col border-l border-[#212121]/90 items-center justify-center  w-full h-40'>
                     <p className='text-4xl text-white font-serif'>5/5</p>
                     <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Template rating</span>
                 </div>

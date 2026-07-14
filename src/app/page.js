@@ -9,16 +9,16 @@ export default function Home() {
 
       {/* Navbar */}
       <Navbar />
-      <div className='flex flex-col items-center justify-center border-x border-mauve-800/90 mx-4 md:mx-auto md:w-[55%] lg:w-[80%]'>
+      <div className='z-10 flex flex-col items-center justify-center border-x border-[#212121]/90 mx-4 md:mx-auto md:w-[55%] lg:w-[80%] xl:w-[90%]'>
         <Hero />
-        <hr className="w-screen border-mauve-800/90" />
+        <hr className="w-screen border border-[#212121]/90" />
         <VideoShowcase />
-        <hr className='w-screen border border-mauve-800/90 ' />
-       
-        {/* <TemplateShowcase /> */}
+        <hr className='w-screen border border-[#212121]/90 ' />
+        <TemplateShowcase />
+        <hr className='w-screen border border-[#212121]/90 ' />
 
         {/* Spacer untuk sementara agar bisa di-scroll (akan diganti dengan section selanjutnya) */}
-        <div className="h-[100vh]" />
+        <div className="h-screen" />
 
       </div>
     </main>

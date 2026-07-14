@@ -44,7 +44,7 @@ export default function Navbar() {
       />
 
       {/* Kontainer Utama Konten */}
-      <div className="relative mx-auto flex max-w-7xl items-center justify-around lg:justify-center gap-x-15 px-6 pt-4 pb-6">
+      <div className="relative mx-auto flex max-w-7xl items-center justify-around lg:justify-center xl:justify-between gap-x-15 px-6 pt-4 pb-6">
         
         {/* Logo */}
         <div className="group flex items-center space-x-2 text-white font-medium tracking-tight cursor-pointer">
@@ -111,7 +111,7 @@ export default function Navbar() {
             animate={{ opacity: 1, backdropFilter: 'blur(24px)' }}
             exit={{ opacity: 0, backdropFilter: 'blur(0px)' }}
             transition={{ duration: 0.3 }}
-            className="fixed inset-0 z-[100] flex flex-col bg-black/60 px-6 py-4"
+            className="fixed inset-0 z-100 flex flex-col bg-black/60 px-6 py-4"
           >
             {/* Header Mobile Menu (Logo & Close Button) */}
             <div className="flex items-center justify-between w-full max-w-7xl mx-auto pt-4">

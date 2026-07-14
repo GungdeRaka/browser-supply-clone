@@ -26,7 +26,7 @@ export default function Hero() {
                 >
                     <path d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z" />
                 </svg>
-                <span className="text-[11px] font-semibold tracking-[0.1em] text-zinc-300 uppercase">
+                <span className="text-[11px] font-semibold tracking-widest text-zinc-300 uppercase">
                     Framer Templates
                 </span>
             </div>
