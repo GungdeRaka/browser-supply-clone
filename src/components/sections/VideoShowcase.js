@@ -11,7 +11,7 @@ export default function VideoShowcase() {
         target: containerRef,
 
 
-        offset: ["start end", "end end"]
+        offset: ["start end", "start center"]
     });
 
     const rotateX = useTransform(scrollYProgress, [0, 1], [25, 0]);

@@ -9,8 +9,8 @@ const NavItem = ({ label, href }) => {
   return (
     <a href={href} className="group relative flex h-5 items-start overflow-hidden">
       <div className="flex flex-col transition-transform duration-500 ease-[cubic-bezier(0.19,1,0.22,1)] group-hover:-translate-y-1/2">
-        <span className="flex h-5 items-center text-sm md:text-md font-medium text-white">{label}</span>
-        <span className="flex h-5 items-center text-sm md:text-md font-medium text-white">{label}</span>
+        <span className="flex h-5 items-center text-sm md:text-md lg:text-base font-medium text-white">{label}</span>
+        <span className="flex h-5 items-center text-sm md:text-md lg:text-base font-medium text-white">{label}</span>
       </div>
     </a>
   );
@@ -64,7 +64,7 @@ export default function Navbar() {
         </div>
 
         {/* Navigation Links (Desktop Only) */}
-        <nav className="hidden lg:flex items-center space-x-2 gap-0.5">
+        <nav className="hidden lg:flex items-center space-x-2 gap-0.5 lg:gap-1.5">
           <NavItem label="Templates" href="#templates" />
           <NavItem label="Live examples" href="#live-examples" />
           <NavItem label="Support" href="#support" />

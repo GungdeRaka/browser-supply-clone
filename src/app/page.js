@@ -2,6 +2,7 @@ import Navbar from '@/components/layout/Navbar';
 import Hero from '@/components/sections/Hero';
 import TemplateShowcase from '@/components/sections/TemplateShowcase';
 import VideoShowcase from '@/components/sections/VideoShowcase';
+import Benefits from '@/components/sections/Benefits';
 
 export default function Home() {
   return (
@@ -15,6 +16,8 @@ export default function Home() {
         <VideoShowcase />
         <hr className='w-screen border border-[#212121]/90 ' />
         <TemplateShowcase />
+        <hr className='w-screen border border-[#212121]/90 ' />
+        <Benefits />
         <hr className='w-screen border border-[#212121]/90 ' />
 
         {/* Spacer untuk sementara agar bisa di-scroll (akan diganti dengan section selanjutnya) */}
