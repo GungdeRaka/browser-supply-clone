@@ -24,7 +24,7 @@ export default function VideoShowcase() {
 
         <section
             ref={containerRef}
-            className="relative z-10 border-x border-mauve-800/90 w-4/6 pb-20 pt-10 flex flex-col items-center justify-center mx-auto"
+            className="relative z-10 pt-5 flex flex-col items-center justify-center mx-auto"
             style={{ perspective: '1200px' }}
         >
 
@@ -36,12 +36,8 @@ export default function VideoShowcase() {
                     transformStyle: "preserve-3d"
                 }}
 
-                className=" max-w-full mx-4 overflow-hidden rounded-lg border border-white/10 bg-[#111113] shadow-2xl"
+                className=" max-w-full mx-4 overflow-hidden rounded-md border border-white/10 bg-[#111113] shadow-2xl"
             >
-                {/* 
-          Placeholder Video. 
-          Pastikan kamu menaruh file video asli di folder public 
-        */}
                 <div className="relative aspect-video w-full bg-zinc-900">
                     <video
                         autoPlay
@@ -50,15 +46,32 @@ export default function VideoShowcase() {
                         playsInline
                         className="h-full w-full object-cover opacity-90"
                     >
-                        {/* Ganti src dengan nama file video kamu yang ada di folder public */}
                         <source src="/hero-section-video.mp4" type="video/mp4" />
                         Browser Anda tidak mendukung tag video.
                     </video>
 
-                    {/* Efek gradient overlay (Opsional, untuk menyatu dengan background) */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
                 </div>
             </motion.div>
+            <div className='grid grid-cols-2 lg:grid-cols-3 w-full border-t border-mauve-800/90 mt-4 '>
+                <div className='flex flex-col border-r border-mauve-800/90 items-center justify-center w-full h-40'>
+                    <p className='text-4xl text-white font-serif'>6+</p>
+                    <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Years building sites</span>
+                </div>
+                {/* <div className=' h-40 md:hidden'/> */}
+                <div className='flex lg:hidden flex-col items-center justify-center w-full h-40'>
+                    <p className='text-4xl text-white font-serif'>5/5</p>
+                    <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Template rating</span>
+                </div>
+                <div className='flex flex-col col-span-2 lg:col-span-1 items-center lg:border-0 border-t border-mauve-800/90 justify-center w-full h-40'>
+                    <p className='text-4xl text-white font-serif'>2,000+</p>
+                    <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Templates sold</span>
+                </div>
+                <div className='lg:flex hidden flex-col border-l border-mauve-800/90 items-center justify-center  w-full h-40'>
+                    <p className='text-4xl text-white font-serif'>5/5</p>
+                    <span className='text-sm lg:text-base text-mauve-400/90 font-sans mt-3'>Template rating</span>
+                </div>
+            </div>
 
         </section>
     );
